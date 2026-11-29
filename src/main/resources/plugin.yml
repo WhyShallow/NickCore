@@ -1,0 +1,29 @@
+name: NickCore
+version: '${version}'
+main: io.github.whyshallow.nickcore.NickCore
+api-version: '26.1.2'
+description: A lightweight and persistent Minecraft nickname management plugin.
+authors: [WhyShallow]
+commands:
+  nick:
+    description: Manage player nicknames.
+    usage: /nick <username> <new nickname> | /nick reset <username> | /nick reload
+permissions:
+  nickcore.use:
+    description: Access NickCore commands.
+    default: op
+  nickcore.set:
+    description: Set player nicknames.
+    default: op
+  nickcore.reset:
+    description: Reset player nicknames.
+    default: op
+  nickcore.reload:
+    description: Reload NickCore configuration.
+    default: op
+  nickcore.bypass:
+    description: Bypass configured nickname restrictions.
+    default: op
+  nickcore.color:
+    description: Use permitted nickname colors.
+    default: op

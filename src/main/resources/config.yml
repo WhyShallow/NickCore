@@ -1,0 +1,37 @@
+nickname:
+  minimum-length: 1
+  maximum-length: 32
+  allowed-characters: '^[A-Za-z0-9 _-]+$'
+  forbidden-characters: ''
+  forbidden-words: []
+  spaces-enabled: true
+  color-formatting-enabled: true
+
+offline-player-support: true
+
+database:
+  file: nickcore.db
+
+permission-defaults:
+  nickcore.use: op
+  nickcore.set: op
+  nickcore.reset: op
+  nickcore.reload: op
+  nickcore.bypass: op
+  nickcore.color: op
+
+messages:
+  prefix: '&8[&bNickCore&8] '
+  changed: '&aSet {player}''s nickname to &f{nickname}&a.'
+  reset: '&aReset {player}''s nickname.'
+  player-not-found: '&cPlayer not found. Only online players and known offline players are supported.'
+  invalid-nickname: '&cThat nickname contains invalid characters or a forbidden word.'
+  nickname-too-long: '&cThat nickname is too long (maximum {maximum} characters).'
+  nickname-too-short: '&cThat nickname is too short (minimum {minimum} characters).'
+  missing-arguments: '&cUsage: /nick <username> <new nickname> | /nick reset <username> | /nick reload'
+  no-permission: '&cYou do not have permission to do that.'
+  color-permission: '&cYou do not have permission to use nickname colors.'
+  database-error: '&cNickCore could not complete the database operation. Check the server log.'
+  reload: '&aNickCore configuration reloaded.'
+  reload-failed: '&cConfiguration could not be reloaded. Check the server log.'
+  offline-disabled: '&cOffline player support is disabled.'
